@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #faf6ef;
+  color: #2a2622;
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-blossom-deep;
+  }
+
+  .btn {
+    @apply inline-block rounded px-7 py-3.5 text-sm font-semibold tracking-wide transition-transform duration-200;
+  }
+
+  .btn-primary {
+    @apply bg-blossom text-forest-deep hover:-translate-y-0.5 hover:bg-cream;
+  }
+
+  .btn-outline {
+    @apply border border-cream/40 text-cream hover:-translate-y-0.5 hover:border-cream;
+  }
+
+  .btn-dark {
+    @apply w-full bg-forest text-cream hover:bg-forest-deep;
+  }
+
+  .section-head {
+    @apply mx-auto mb-14 max-w-xl text-center;
+  }
+
+  .section-head h2 {
+    @apply mt-3 text-3xl text-forest md:text-4xl;
+  }
+
+  .section-head p {
+    @apply mt-3 text-[0.98rem] text-charcoal/70;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes fadeup {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.macaw-wing {
+  transform-box: fill-box;
+  transform-origin: 20% 90%;
+  animation: flap 0.55s ease-in-out infinite alternate;
+}
+@keyframes flap {
+  from { transform: rotate(-14deg); }
+  to { transform: rotate(16deg); }
+}

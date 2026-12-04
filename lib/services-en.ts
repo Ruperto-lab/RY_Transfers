@@ -1,0 +1,15 @@
+// Textos en inglés de cada servicio (los de español están en services.ts).
+export const servicesEn: Record<string, { summary: string; description: string }> = {
+  "volcan-poas-national-park-one-day-tour": { summary: "Day tour to the active crater of Poás Volcano.", description: "A full day to one of Costa Rica's most visited volcanoes. Pickup from your hotel or the airport, private transportation and plenty of time at the crater viewpoint and the national park trails." },
+  "hacienda-alsacia-starbucks-coffee-farm": { summary: "Transfer to the Hacienda Alsacia coffee farm.", description: "We take you to Starbucks' coffee farm on the slopes of Poás Volcano, ideal to discover Costa Rican coffee from seed to cup in a private, non-stop transfer." },
+  "san-jose-downtown": { summary: "Private transfer to downtown San José.", description: "A quick, direct service to downtown San José, perfect for meetings, shopping or connections within the capital city." },
+  "monteverde-puntarenas": { summary: "Private transfer to the cloud forests of Monteverde.", description: "A comfortable, safe transfer to Monteverde, Costa Rica's best-known cloud forest area, ideal for nature and adventure travel." },
+  "uvita-puntarenas": { summary: "Private transfer to Uvita, on the southern Pacific coast.", description: "We take you to Uvita, home of Ballena Marine National Park, with a direct private service from your starting point." },
+  "puerto-viejo-limon": { summary: "Private transfer to Puerto Viejo on the southern Caribbean.", description: "A private transfer to the Costa Rican Caribbean, with beaches, Afro-Caribbean culture and a vibe completely different from the rest of the country." },
+  "jaco-beach-puntarenas": { summary: "Private transfer to Jacó, the beach closest to San José.", description: "One of the most popular Pacific beaches, a little over an hour from San José. Ideal for short weekend getaways." },
+  "manuel-antonio-national-park-quepos": { summary: "Private transfer to Manuel Antonio and Quepos.", description: "A direct transfer to Manuel Antonio, one of the world's most famous national parks for its biodiversity and beaches." },
+  "tamarindo-guanacaste": { summary: "Private transfer to Tamarindo, Guanacaste.", description: "A private service to Tamarindo on the northern Pacific, known for surfing, nightlife and sunsets." },
+  "la-fortuna-san-carlos": { summary: "Private transfer to La Fortuna and Arenal Volcano.", description: "A private transfer to La Fortuna de San Carlos, at the foot of Arenal Volcano, an area of hot springs and adventure tourism." },
+  "santa-teresa-puntarenas": { summary: "Private transfer to Santa Teresa, Nicoya Peninsula.", description: "One of our longer transfers, to Santa Teresa on the Nicoya Peninsula, internationally known for surfing and yoga." },
+  "tortuguero-national-park-limon": { summary: "Transfer and coordination to Tortuguero, Limón.", description: "We take you to the boarding point for Tortuguero, famous for turtle nesting and its navigable canals in the Caribbean jungle." },
+};
