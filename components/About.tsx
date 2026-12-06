@@ -10,10 +10,16 @@ export default function About() {
   const p = d.about.p;
   return (
     <section id="about" className="bg-cream-deep py-24">
-      <div className="mx-auto grid max-w-[1180px] grid-cols-1 gap-16 px-6 md:grid-cols-[0.85fr_1.15fr] md:items-center">
-        <div className="relative">
-          <div aria-hidden="true" className="absolute -left-6 -top-6 -z-10 h-28 w-28 rounded border border-blossom-deep" />
-          <Image src={site.aboutImage} alt={site.name} width={640} height={420} className="rounded-md shadow-[0_30px_60px_-25px_rgba(30,61,47,0.35)]" />
+      <div className="mx-auto grid max-w-[1180px] grid-cols-1 gap-16 px-6 md:grid-cols-[0.9fr_1.1fr] md:items-center">
+        <div className="relative flex items-center justify-center p-4">
+          <div aria-hidden="true" className="absolute -left-2 -top-2 -z-10 h-28 w-28 rounded border border-blossom-deep/40" />
+          <Image
+            src="/delicada-rama-flores-cerezo-rosadas_191095-86181.avif"
+            alt="Rama de flores de cerezo"
+            width={640}
+            height={420}
+            className="w-full h-auto object-contain drop-shadow-md"
+          />
         </div>
         <div>
           <BranchDivider />
