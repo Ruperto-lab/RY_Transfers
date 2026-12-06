@@ -12,13 +12,12 @@ export default function About() {
     <section id="about" className="bg-cream-deep py-24">
       <div className="mx-auto grid max-w-[1180px] grid-cols-1 gap-16 px-6 md:grid-cols-[0.9fr_1.1fr] md:items-center">
         <div className="relative flex items-center justify-center p-4">
-          <div aria-hidden="true" className="absolute -left-2 -top-2 -z-10 h-28 w-28 rounded border border-blossom-deep/40" />
           <Image
             src="/flor-cerezo.webp"
             alt="Rama de flores de cerezo"
             width={640}
             height={640}
-            className="w-full max-w-[480px] h-auto object-contain mx-auto"
+            className="w-full max-w-[480px] h-auto object-contain mx-auto drop-shadow-[0_12px_18px_rgba(60,40,30,0.18)]"
           />
         </div>
         <div>
