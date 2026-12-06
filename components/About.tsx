@@ -14,11 +14,11 @@ export default function About() {
         <div className="relative flex items-center justify-center p-4">
           <div aria-hidden="true" className="absolute -left-2 -top-2 -z-10 h-28 w-28 rounded border border-blossom-deep/40" />
           <Image
-            src="/delicada-rama-flores-cerezo-rosadas_191095-86181.avif"
+            src="/flor-cerezo.webp"
             alt="Rama de flores de cerezo"
             width={640}
-            height={420}
-            className="w-full h-auto object-contain drop-shadow-md"
+            height={640}
+            className="w-full max-w-[480px] h-auto object-contain mx-auto"
           />
         </div>
         <div>
